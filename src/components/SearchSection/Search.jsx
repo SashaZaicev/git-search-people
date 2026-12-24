@@ -1,5 +1,5 @@
 import React from 'react';
-import * as axios from "axios";
+import axios from "axios";
 
 class Search extends React.Component {
     state = {
